@@ -1,4 +1,4 @@
-/* IND : Script dibuat oleh fahmiwirp, berisi tentang penggunaan radio voice untuk server berbasis voice only. dilarang kerja untuk diperjualbelikan*/
+/* IND : Script dibuat oleh fahmiwirp, berisi tentang penggunaan radio voice untuk server berbasis voice only. dilarang kerass !!! untuk diperjualbelikan*/
 /* Sebelum menggunakan nya, server anda wajib memiliki script voice dari CyberMor SampVoice. berikut link download nya : https://github.com/CyberMor/sampvoice*/
 /* Untuk Order Jasa Script, Textdraw, Create Server dan lain lain, kunjungi halaman web di sampstore.my.id*/
 #include <sampvoice>
